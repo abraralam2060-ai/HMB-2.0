@@ -1,0 +1,6 @@
+{
+  "name": "Handle My Business",
+  "description": "Offline-first IRD-compliant billing, POS, inventory, payroll, and double-entry accounting app for VAT-registered and PAN-only businesses in Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
